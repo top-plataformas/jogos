@@ -463,32 +463,7 @@ footer {
    🔒 PROTEÇÃO CONTRA SELEÇÃO E CÓPIA
 ====================================== */
 
-body {
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-    user-select: none;
-}
-
-/* Mantém a pesquisa selecionável e editável */
-input,
-textarea {
-    -webkit-user-select: text;
-    -moz-user-select: text;
-    -ms-user-select: text;
-    user-select: text;
-}
-
-/* Impede arrastar imagens */
-img {
-    -webkit-user-drag: none;
-    user-drag: none;
-}
-
-/* ======================================
-   🔒 PROTEÇÃO EXTRA PARA CELULARES
-====================================== */
-
+/* Impede seleção de textos em toda a página */
 html,
 body,
 body * {
@@ -500,7 +475,7 @@ body * {
     -webkit-touch-callout: none !important;
 }
 
-/* Mantém os campos de pesquisa funcionando */
+/* Mantém pesquisa e campos editáveis funcionando */
 input,
 textarea,
 [contenteditable="true"] {
@@ -510,4 +485,11 @@ textarea,
     user-select: text !important;
 
     -webkit-touch-callout: default !important;
+}
+
+/* Impede arrastar imagens */
+img {
+    -webkit-user-drag: none !important;
+    user-drag: none !important;
+    pointer-events: auto;
 }
