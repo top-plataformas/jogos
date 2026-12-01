@@ -458,3 +458,29 @@ footer {
     max-width: 350px;
     text-align: center;
 }
+
+/* ======================================
+   🔒 PROTEÇÃO CONTRA SELEÇÃO E CÓPIA
+====================================== */
+
+body {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+/* Mantém a pesquisa selecionável e editável */
+input,
+textarea {
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    user-select: text;
+}
+
+/* Impede arrastar imagens */
+img {
+    -webkit-user-drag: none;
+    user-drag: none;
+}

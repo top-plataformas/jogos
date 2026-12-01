@@ -607,3 +607,30 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 });
+
+// ======================================
+// 🔒 PROTEÇÃO CONTRA CÓPIA
+// ======================================
+
+document.addEventListener("selectstart", function (e) {
+    if (e.target.closest("input, textarea")) return;
+    e.preventDefault();
+});
+
+document.addEventListener("copy", function (e) {
+    e.preventDefault();
+});
+
+document.addEventListener("cut", function (e) {
+    e.preventDefault();
+});
+
+document.addEventListener("contextmenu", function (e) {
+    e.preventDefault();
+});
+
+document.addEventListener("dragstart", function (e) {
+    if (e.target.tagName === "IMG") {
+        e.preventDefault();
+    }
+});
